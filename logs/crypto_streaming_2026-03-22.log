@@ -1,0 +1,34 @@
+2026-03-22 14:16:57 | INFO     | __main__:test_coingecko_api - Fetching prices for: ['bitcoin', 'ethereum', 'binancecoin', 'cardano', 'solana']
+2026-03-22 14:16:57 | INFO     | __main__:test_coingecko_api - API URL: https://api.coingecko.com/api/v3/simple/price
+2026-03-22 14:17:54 | INFO     | __main__:test_kafka_producer - ✓ Connected to Kafka: localhost:9092
+2026-03-22 14:17:54 | INFO     | __main__:test_kafka_producer - ✓ Topic: crypto-prices
+2026-03-22 14:17:57 | SUCCESS  | __main__:test_kafka_producer - ✓ Sent: bitcoin @ $67234.12
+2026-03-22 14:17:57 | DEBUG    | __main__:test_kafka_producer -   Topic: crypto-prices
+2026-03-22 14:17:57 | DEBUG    | __main__:test_kafka_producer -   Partition: 0
+2026-03-22 14:17:57 | DEBUG    | __main__:test_kafka_producer -   Offset: 0
+2026-03-22 14:17:57 | SUCCESS  | __main__:test_kafka_producer - ✓ Sent: ethereum @ $3521.45
+2026-03-22 14:17:57 | DEBUG    | __main__:test_kafka_producer -   Topic: crypto-prices
+2026-03-22 14:17:57 | DEBUG    | __main__:test_kafka_producer -   Partition: 0
+2026-03-22 14:17:57 | DEBUG    | __main__:test_kafka_producer -   Offset: 1
+2026-03-22 14:17:57 | SUCCESS  | __main__:test_kafka_producer - ✓ Sent: solana @ $142.67
+2026-03-22 14:17:57 | DEBUG    | __main__:test_kafka_producer -   Topic: crypto-prices
+2026-03-22 14:17:57 | DEBUG    | __main__:test_kafka_producer -   Partition: 0
+2026-03-22 14:17:57 | DEBUG    | __main__:test_kafka_producer -   Offset: 2
+2026-03-22 14:18:45 | INFO     | __main__:test_kafka_consumer - ✓ Connected to Kafka: localhost:9092
+2026-03-22 14:18:45 | INFO     | __main__:test_kafka_consumer - ✓ Subscribed to topic: crypto-prices
+2026-03-22 14:22:03 | INFO     | __main__:test_kafka_producer - ✓ Connected to Kafka: localhost:9092
+2026-03-22 14:22:03 | INFO     | __main__:test_kafka_producer - ✓ Topic: crypto-prices
+2026-03-22 14:22:03 | SUCCESS  | __main__:test_kafka_producer - ✓ Sent: bitcoin @ $67234.12
+2026-03-22 14:22:03 | DEBUG    | __main__:test_kafka_producer -   Topic: crypto-prices
+2026-03-22 14:22:03 | DEBUG    | __main__:test_kafka_producer -   Partition: 0
+2026-03-22 14:22:03 | DEBUG    | __main__:test_kafka_producer -   Offset: 3
+2026-03-22 14:22:03 | SUCCESS  | __main__:test_kafka_producer - ✓ Sent: ethereum @ $3521.45
+2026-03-22 14:22:03 | DEBUG    | __main__:test_kafka_producer -   Topic: crypto-prices
+2026-03-22 14:22:03 | DEBUG    | __main__:test_kafka_producer -   Partition: 0
+2026-03-22 14:22:03 | DEBUG    | __main__:test_kafka_producer -   Offset: 4
+2026-03-22 14:22:03 | SUCCESS  | __main__:test_kafka_producer - ✓ Sent: solana @ $142.67
+2026-03-22 14:22:03 | DEBUG    | __main__:test_kafka_producer -   Topic: crypto-prices
+2026-03-22 14:22:03 | DEBUG    | __main__:test_kafka_producer -   Partition: 0
+2026-03-22 14:22:03 | DEBUG    | __main__:test_kafka_producer -   Offset: 5
+2026-03-22 14:23:22 | INFO     | __main__:test_kafka_consumer - ✓ Connected to Kafka: localhost:9092
+2026-03-22 14:23:22 | INFO     | __main__:test_kafka_consumer - ✓ Subscribed to topic: crypto-prices
