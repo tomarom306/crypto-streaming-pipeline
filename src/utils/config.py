@@ -25,7 +25,7 @@ class Config:
     CRYPTO_IDS = os.getenv('CRYPTO_IDS', 'bitcoin,ethereum').split(',')
     
     # Settings
-    FETCH_INTERVAL = int(os.getenv('FETCH_INTERVAL', 10))
+    FETCH_INTERVAL = int(os.getenv('FETCH_INTERVAL', 60))  # Changed from 10 to 60 seconds
     PRICE_CHANGE_ALERT_PERCENT = float(os.getenv('PRICE_CHANGE_ALERT_PERCENT', 5.0))
     DASHBOARD_REFRESH_SECONDS = int(os.getenv('DASHBOARD_REFRESH_SECONDS', 10))
     
