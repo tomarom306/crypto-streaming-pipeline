@@ -1,0 +1,352 @@
+2026-04-05 22:17:45 | INFO     | __main__:connect - ✓ Connected to PostgreSQL
+2026-04-05 22:17:46 | INFO     | __main__:initialize_schema - ✓ Database schema initialized
+2026-04-05 22:17:51 | DEBUG    | __main__:insert_price - ✓ Inserted BTC price: $67234.12
+2026-04-05 22:18:00 | INFO     | __main__:close - Database connection closed
+2026-04-05 22:26:19 | INFO     | __main__:connect - ✓ Connected to PostgreSQL
+2026-04-05 22:26:19 | INFO     | __main__:initialize_schema - ✓ Database schema initialized
+2026-04-05 22:26:19 | DEBUG    | __main__:insert_price - ✓ Inserted BTC price: $67234.12
+2026-04-05 22:26:19 | INFO     | __main__:close - Database connection closed
+2026-04-05 22:28:01 | INFO     | __main__:main - ============================================================
+2026-04-05 22:28:01 | INFO     | __main__:main - Starting Crypto Price Producer
+2026-04-05 22:28:01 | INFO     | __main__:main - ============================================================
+2026-04-05 22:28:01 | INFO     | __main__:main - Tracking: ['bitcoin', 'ethereum', 'binancecoin', 'cardano', 'solana']
+2026-04-05 22:28:01 | INFO     | __main__:main - Fetch interval: 60s
+2026-04-05 22:28:01 | INFO     | __main__:main - Kafka topic: crypto-prices
+2026-04-05 22:28:01 | INFO     | __main__:main - ============================================================
+2026-04-05 22:28:01 | INFO     | src.producer.price_fetcher:__init__ - PriceFetcher initialized for: ['bitcoin', 'ethereum', 'binancecoin', 'cardano', 'solana']
+2026-04-05 22:28:01 | INFO     | src.producer.kafka_producer:_connect - ✓ Connected to Kafka: localhost:9092
+2026-04-05 22:28:01 | INFO     | src.producer.kafka_producer:_connect - ✓ Publishing to topic: crypto-prices
+2026-04-05 22:28:01 | INFO     | __main__:main - ✓ All components initialized
+2026-04-05 22:28:01 | INFO     | __main__:main - Fetching prices...
+2026-04-05 22:28:03 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $592.71
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 0
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $67,183.00
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 1
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 2
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,050.80
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 3
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.47
+2026-04-05 22:28:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 4
+2026-04-05 22:28:03 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-05 22:28:03 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-05 22:28:03 | INFO     | __main__:main -   BINANCECOIN $    592.71 📈   0.14%
+2026-04-05 22:28:03 | INFO     | __main__:main -   BITCOIN $ 67,183.00 📉  -0.37%
+2026-04-05 22:28:03 | INFO     | __main__:main -   CARDANO $      0.24 📉  -1.08%
+2026-04-05 22:28:03 | INFO     | __main__:main -   ETHEREUM $  2,050.80 📉  -0.33%
+2026-04-05 22:28:03 | INFO     | __main__:main -   SOLANA $     79.47 📉  -1.95%
+2026-04-05 22:28:03 | INFO     | __main__:main - Stats: 5 sent, 0 failed, 2s uptime
+2026-04-05 22:28:03 | INFO     | __main__:main - Sleeping for 58.0s...
+2026-04-05 22:28:19 | INFO     | __main__:main - ============================================================
+2026-04-05 22:28:19 | INFO     | __main__:main - Starting Crypto Price Consumer
+2026-04-05 22:28:19 | INFO     | __main__:main - ============================================================
+2026-04-05 22:28:19 | INFO     | src.storage.db_client:connect - ✓ Connected to PostgreSQL
+2026-04-05 22:28:19 | INFO     | src.storage.db_client:initialize_schema - ✓ Database schema initialized
+2026-04-05 22:28:19 | INFO     | src.consumer.kafka_consumer:_connect - ✓ Connected to Kafka: localhost:9092
+2026-04-05 22:28:19 | INFO     | src.consumer.kafka_consumer:_connect - ✓ Subscribed to topic: crypto-prices
+2026-04-05 22:28:19 | INFO     | src.consumer.kafka_consumer:_connect - ✓ Consumer group: crypto-consumer-group
+2026-04-05 22:28:19 | INFO     | __main__:main - ✓ All components initialized
+2026-04-05 22:28:19 | INFO     | __main__:main - Waiting for messages...
+2026-04-05 22:28:19 | INFO     | src.consumer.kafka_consumer:consume_messages - Starting to consume messages...
+2026-04-05 22:29:01 | INFO     | __main__:main - Fetching prices...
+2026-04-05 22:29:01 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $592.71
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 5
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $67,183.00
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 6
+2026-04-05 22:29:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BINANCECOIN price: $592.71
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 7
+2026-04-05 22:29:01 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BINANCECOIN
+2026-04-05 22:29:01 | DEBUG    | src.consumer.processor:_update_moving_averages - BINANCECOIN MAs: 5min=$592.71, 15min=$592.71, 1hr=$592.71
+2026-04-05 22:29:01 | INFO     | __main__:process_message - ✓ Processed BINANCECOIN: $592.71 (Total: 1)
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,050.80
+2026-04-05 22:29:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $67183
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 8
+2026-04-05 22:29:01 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-05 22:29:01 | DEBUG    | src.consumer.processor:_update_moving_averages - BITCOIN MAs: 5min=$67183.00, 15min=$67183.00, 1hr=$67183.00
+2026-04-05 22:29:01 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $67,183.00 (Total: 2)
+2026-04-05 22:29:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.243245
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.47
+2026-04-05 22:29:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 9
+2026-04-05 22:29:01 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-05 22:29:01 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-05 22:29:01 | INFO     | __main__:main -   BINANCECOIN $    592.71 📈   0.14%
+2026-04-05 22:29:01 | INFO     | __main__:main -   BITCOIN $ 67,183.00 📉  -0.37%
+2026-04-05 22:29:01 | INFO     | __main__:main -   CARDANO $      0.24 📉  -1.08%
+2026-04-05 22:29:01 | INFO     | __main__:main -   ETHEREUM $  2,050.80 📉  -0.33%
+2026-04-05 22:29:01 | INFO     | __main__:main -   SOLANA $     79.47 📉  -1.95%
+2026-04-05 22:29:01 | INFO     | __main__:main - Stats: 10 sent, 0 failed, 60s uptime
+2026-04-05 22:29:01 | INFO     | __main__:main - Sleeping for 59.8s...
+2026-04-05 22:29:01 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-05 22:29:01 | DEBUG    | src.consumer.processor:_update_moving_averages - CARDANO MAs: 5min=$0.24, 15min=$0.24, 1hr=$0.24
+2026-04-05 22:29:01 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 3)
+2026-04-05 22:29:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2050.8
+2026-04-05 22:29:01 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-05 22:29:01 | DEBUG    | src.consumer.processor:_update_moving_averages - ETHEREUM MAs: 5min=$2050.80, 15min=$2050.80, 1hr=$2050.80
+2026-04-05 22:29:01 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,050.80 (Total: 4)
+2026-04-05 22:29:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.47
+2026-04-05 22:29:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-05 22:29:02 | DEBUG    | src.consumer.processor:_update_moving_averages - SOLANA MAs: 5min=$79.47, 15min=$79.47, 1hr=$79.47
+2026-04-05 22:29:02 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.47 (Total: 5)
+2026-04-05 22:30:01 | INFO     | __main__:main - Fetching prices...
+2026-04-05 22:30:02 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $592.76
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 10
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BINANCECOIN price: $592.76
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $67,187.00
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 11
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BINANCECOIN
+2026-04-05 22:30:02 | DEBUG    | src.consumer.processor:_update_moving_averages - BINANCECOIN MAs: 5min=$592.74, 15min=$592.74, 1hr=$592.74
+2026-04-05 22:30:02 | INFO     | __main__:process_message - ✓ Processed BINANCECOIN: $592.76 (Total: 6)
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 12
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $67187
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-05 22:30:02 | DEBUG    | src.consumer.processor:_update_moving_averages - BITCOIN MAs: 5min=$67185.00, 15min=$67185.00, 1hr=$67185.00
+2026-04-05 22:30:02 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $67,187.00 (Total: 7)
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,051.01
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 13
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.243177
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-05 22:30:02 | DEBUG    | src.consumer.processor:_update_moving_averages - CARDANO MAs: 5min=$0.24, 15min=$0.24, 1hr=$0.24
+2026-04-05 22:30:02 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 8)
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2051.01
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.46
+2026-04-05 22:30:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 14
+2026-04-05 22:30:02 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-05 22:30:02 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-05 22:30:02 | INFO     | __main__:main -   BINANCECOIN $    592.76 📈   0.15%
+2026-04-05 22:30:02 | INFO     | __main__:main -   BITCOIN $ 67,187.00 📉  -0.36%
+2026-04-05 22:30:02 | INFO     | __main__:main -   CARDANO $      0.24 📉  -1.11%
+2026-04-05 22:30:02 | INFO     | __main__:main -   ETHEREUM $  2,051.01 📉  -0.32%
+2026-04-05 22:30:02 | INFO     | __main__:main -   SOLANA $     79.46 📉  -1.97%
+2026-04-05 22:30:02 | INFO     | __main__:main - Stats: 15 sent, 0 failed, 121s uptime
+2026-04-05 22:30:02 | INFO     | __main__:main - Sleeping for 59.3s...
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-05 22:30:02 | DEBUG    | src.consumer.processor:_update_moving_averages - ETHEREUM MAs: 5min=$2050.91, 15min=$2050.91, 1hr=$2050.91
+2026-04-05 22:30:02 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,051.01 (Total: 9)
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.46
+2026-04-05 22:30:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-05 22:30:02 | DEBUG    | src.consumer.processor:_update_moving_averages - SOLANA MAs: 5min=$79.47, 15min=$79.47, 1hr=$79.47
+2026-04-05 22:30:02 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.46 (Total: 10)
+2026-04-05 22:31:01 | INFO     | __main__:main - Fetching prices...
+2026-04-05 22:31:03 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $592.74
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 15
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BINANCECOIN price: $592.74
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BINANCECOIN
+2026-04-05 22:31:03 | DEBUG    | src.consumer.processor:_update_moving_averages - BINANCECOIN MAs: 5min=$592.74, 15min=$592.74, 1hr=$592.74
+2026-04-05 22:31:03 | INFO     | __main__:process_message - ✓ Processed BINANCECOIN: $592.74 (Total: 11)
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $67,197.00
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 16
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $67197
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-05 22:31:03 | DEBUG    | src.consumer.processor:_update_moving_averages - BITCOIN MAs: 5min=$67189.00, 15min=$67189.00, 1hr=$67189.00
+2026-04-05 22:31:03 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $67,197.00 (Total: 12)
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 17
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.243133
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,051.09
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 18
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-05 22:31:03 | DEBUG    | src.consumer.processor:_update_moving_averages - CARDANO MAs: 5min=$0.24, 15min=$0.24, 1hr=$0.24
+2026-04-05 22:31:03 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 13)
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2051.09
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-05 22:31:03 | DEBUG    | src.consumer.processor:_update_moving_averages - ETHEREUM MAs: 5min=$2050.97, 15min=$2050.97, 1hr=$2050.97
+2026-04-05 22:31:03 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,051.09 (Total: 14)
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.45
+2026-04-05 22:31:03 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 19
+2026-04-05 22:31:03 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-05 22:31:03 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-05 22:31:03 | INFO     | __main__:main -   BINANCECOIN $    592.74 📈   0.31%
+2026-04-05 22:31:03 | INFO     | __main__:main -   BITCOIN $ 67,197.00 📉  -0.16%
+2026-04-05 22:31:03 | INFO     | __main__:main -   CARDANO $      0.24 📉  -1.01%
+2026-04-05 22:31:03 | INFO     | __main__:main -   ETHEREUM $  2,051.09 📉  -0.11%
+2026-04-05 22:31:03 | INFO     | __main__:main -   SOLANA $     79.45 📉  -1.98%
+2026-04-05 22:31:03 | INFO     | __main__:main - Stats: 20 sent, 0 failed, 182s uptime
+2026-04-05 22:31:03 | INFO     | __main__:main - Sleeping for 57.9s...
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.45
+2026-04-05 22:31:03 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-05 22:31:03 | DEBUG    | src.consumer.processor:_update_moving_averages - SOLANA MAs: 5min=$79.46, 15min=$79.46, 1hr=$79.46
+2026-04-05 22:31:03 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.45 (Total: 15)
+2026-04-05 22:32:01 | INFO     | __main__:main - Fetching prices...
+2026-04-05 22:32:01 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-05 22:32:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $592.74
+2026-04-05 22:32:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 20
+2026-04-05 22:32:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BINANCECOIN price: $592.74
+2026-04-05 22:32:01 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BINANCECOIN
+2026-04-05 22:32:01 | DEBUG    | src.consumer.processor:_update_moving_averages - BINANCECOIN MAs: 5min=$592.74, 15min=$592.74, 1hr=$592.74
+2026-04-05 22:32:01 | INFO     | __main__:process_message - ✓ Processed BINANCECOIN: $592.74 (Total: 16)
+2026-04-05 22:32:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $67,197.00
+2026-04-05 22:32:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 21
+2026-04-05 22:32:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $67197
+2026-04-05 22:32:01 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-05 22:32:01 | DEBUG    | src.consumer.processor:_update_moving_averages - BITCOIN MAs: 5min=$67191.00, 15min=$67191.00, 1hr=$67191.00
+2026-04-05 22:32:01 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $67,197.00 (Total: 17)
+2026-04-05 22:32:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-05 22:32:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 22
+2026-04-05 22:32:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.243133
+2026-04-05 22:32:01 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-05 22:32:01 | DEBUG    | src.consumer.processor:_update_moving_averages - CARDANO MAs: 5min=$0.24, 15min=$0.24, 1hr=$0.24
+2026-04-05 22:32:01 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 18)
+2026-04-05 22:32:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,051.09
+2026-04-05 22:32:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 23
+2026-04-05 22:32:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2051.09
+2026-04-05 22:32:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.45
+2026-04-05 22:32:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 24
+2026-04-05 22:32:02 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-05 22:32:02 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-05 22:32:02 | INFO     | __main__:main -   BINANCECOIN $    592.74 📈   0.31%
+2026-04-05 22:32:02 | INFO     | __main__:main -   BITCOIN $ 67,197.00 📉  -0.16%
+2026-04-05 22:32:02 | INFO     | __main__:main -   CARDANO $      0.24 📉  -1.01%
+2026-04-05 22:32:02 | INFO     | __main__:main -   ETHEREUM $  2,051.09 📉  -0.11%
+2026-04-05 22:32:02 | INFO     | __main__:main -   SOLANA $     79.45 📉  -1.98%
+2026-04-05 22:32:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-05 22:32:02 | INFO     | __main__:main - Stats: 25 sent, 0 failed, 240s uptime
+2026-04-05 22:32:02 | DEBUG    | src.consumer.processor:_update_moving_averages - ETHEREUM MAs: 5min=$2051.00, 15min=$2051.00, 1hr=$2051.00
+2026-04-05 22:32:02 | INFO     | __main__:main - Sleeping for 59.8s...
+2026-04-05 22:32:02 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,051.09 (Total: 19)
+2026-04-05 22:32:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.45
+2026-04-05 22:32:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-05 22:32:02 | DEBUG    | src.consumer.processor:_update_moving_averages - SOLANA MAs: 5min=$79.46, 15min=$79.46, 1hr=$79.46
+2026-04-05 22:32:02 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.45 (Total: 20)
+2026-04-05 22:33:01 | INFO     | __main__:main - Fetching prices...
+2026-04-05 22:33:02 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $592.71
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 25
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BINANCECOIN price: $592.71
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BINANCECOIN
+2026-04-05 22:33:02 | DEBUG    | src.consumer.processor:_update_moving_averages - BINANCECOIN MAs: 5min=$592.73, 15min=$592.73, 1hr=$592.73
+2026-04-05 22:33:02 | INFO     | __main__:process_message - ✓ Processed BINANCECOIN: $592.71 (Total: 21)
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $67,196.00
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 26
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $67196
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-05 22:33:02 | DEBUG    | src.consumer.processor:_update_moving_averages - BITCOIN MAs: 5min=$67192.00, 15min=$67192.00, 1hr=$67192.00
+2026-04-05 22:33:02 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $67,196.00 (Total: 22)
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 27
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.243071
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-05 22:33:02 | DEBUG    | src.consumer.processor:_update_moving_averages - CARDANO MAs: 5min=$0.24, 15min=$0.24, 1hr=$0.24
+2026-04-05 22:33:02 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 23)
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,050.38
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 28
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2050.38
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-05 22:33:02 | DEBUG    | src.consumer.processor:_update_moving_averages - ETHEREUM MAs: 5min=$2050.87, 15min=$2050.87, 1hr=$2050.87
+2026-04-05 22:33:02 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,050.38 (Total: 24)
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.45
+2026-04-05 22:33:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 29
+2026-04-05 22:33:02 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-05 22:33:02 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-05 22:33:02 | INFO     | __main__:main -   BINANCECOIN $    592.71 📈   0.30%
+2026-04-05 22:33:02 | INFO     | __main__:main -   BITCOIN $ 67,196.00 📉  -0.16%
+2026-04-05 22:33:02 | INFO     | __main__:main -   CARDANO $      0.24 📉  -1.03%
+2026-04-05 22:33:02 | INFO     | __main__:main -   ETHEREUM $  2,050.38 📉  -0.14%
+2026-04-05 22:33:02 | INFO     | __main__:main -   SOLANA $     79.45 📉  -1.98%
+2026-04-05 22:33:02 | INFO     | __main__:main - Stats: 30 sent, 0 failed, 301s uptime
+2026-04-05 22:33:02 | INFO     | __main__:main - Sleeping for 59.2s...
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.45
+2026-04-05 22:33:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-05 22:33:02 | DEBUG    | src.consumer.processor:_update_moving_averages - SOLANA MAs: 5min=$79.46, 15min=$79.46, 1hr=$79.46
+2026-04-05 22:33:02 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.45 (Total: 25)
+2026-04-05 22:34:01 | INFO     | __main__:main - Fetching prices...
+2026-04-05 22:34:01 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-05 22:34:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $592.71
+2026-04-05 22:34:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 30
+2026-04-05 22:34:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BINANCECOIN price: $592.71
+2026-04-05 22:34:01 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BINANCECOIN
+2026-04-05 22:34:01 | DEBUG    | src.consumer.processor:_update_moving_averages - BINANCECOIN MAs: 5min=$592.73, 15min=$592.73, 1hr=$592.73
+2026-04-05 22:34:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $67,196.00
+2026-04-05 22:34:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 31
+ 26)
+2026-04-05 22:34:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $67196
+2026-04-05 22:34:01 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-05 22:34:01 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 32
+2026-04-05 22:34:01 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-05 22:34:01 | DEBUG    | src.consumer.processor:_update_moving_averages - BITCOIN MAs: 5min=$67194.60, 15min=$67192.67, 1hr=$67192.67
+2026-04-05 22:34:01 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $67,196.00 (Total: 27)
+2026-04-05 22:34:01 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.243071
+2026-04-05 22:34:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,050.38
+2026-04-05 22:34:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 33
+2026-04-05 22:34:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-05 22:34:02 | DEBUG    | src.consumer.processor:_update_moving_averages - CARDANO MAs: 5min=$0.24, 15min=$0.24, 1hr=$0.24
+2026-04-05 22:34:02 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 28)
+2026-04-05 22:34:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2050.38
+2026-04-05 22:34:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-05 22:34:02 | DEBUG    | src.consumer.processor:_update_moving_averages - ETHEREUM MAs: 5min=$2050.79, 15min=$2050.79, 1hr=$2050.79
+2026-04-05 22:34:02 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,050.38 (Total: 29)
+2026-04-05 22:34:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.45
+2026-04-05 22:34:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 34
+2026-04-05 22:34:02 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-05 22:34:02 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-05 22:34:02 | INFO     | __main__:main -   BINANCECOIN $    592.71 📈   0.30%
+2026-04-05 22:34:02 | INFO     | __main__:main -   BITCOIN $ 67,196.00 📉  -0.16%
+2026-04-05 22:34:02 | INFO     | __main__:main -   CARDANO $      0.24 📉  -1.03%
+2026-04-05 22:34:02 | INFO     | __main__:main -   ETHEREUM $  2,050.38 📉  -0.14%
+2026-04-05 22:34:02 | INFO     | __main__:main -   SOLANA $     79.45 📉  -1.98%
+2026-04-05 22:34:02 | INFO     | __main__:main - Stats: 35 sent, 0 failed, 360s uptime
+2026-04-05 22:34:02 | INFO     | __main__:main - Sleeping for 59.8s...
+2026-04-05 22:34:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.45
+2026-04-05 22:34:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-05 22:34:02 | DEBUG    | src.consumer.processor:_update_moving_averages - SOLANA MAs: 5min=$79.45, 15min=$79.45, 1hr=$79.45
+2026-04-05 22:34:02 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.45 (Total: 30)
+2026-04-05 22:35:01 | INFO     | __main__:main - Fetching prices...
+2026-04-05 22:35:02 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $592.67
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 35
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BINANCECOIN price: $592.67
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $67,200.00
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 36
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BINANCECOIN
+2026-04-05 22:35:02 | DEBUG    | src.consumer.processor:_update_moving_averages - BINANCECOIN MAs: 5min=$592.71, 15min=$592.72, 1hr=$592.72
+2026-04-05 22:35:02 | INFO     | __main__:process_message - ✓ Processed BINANCECOIN: $592.67 (Total: 31)
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $67200
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-05 22:35:02 | DEBUG    | src.consumer.processor:_update_moving_averages - BITCOIN MAs: 5min=$67197.20, 15min=$67193.71, 1hr=$67193.71
+2026-04-05 22:35:02 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $67,200.00 (Total: 32)
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 37
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.243078
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-05 22:35:02 | DEBUG    | src.consumer.processor:_update_moving_averages - CARDANO MAs: 5min=$0.24, 15min=$0.24, 1hr=$0.24
+2026-04-05 22:35:02 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 33)
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,050.28
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 38
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2050.28
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-05 22:35:02 | DEBUG    | src.consumer.processor:_update_moving_averages - ETHEREUM MAs: 5min=$2050.64, 15min=$2050.72, 1hr=$2050.72
+2026-04-05 22:35:02 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,050.28 (Total: 34)
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.44
+2026-04-05 22:35:02 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 39
+2026-04-05 22:35:02 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-05 22:35:02 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-05 22:35:02 | INFO     | __main__:main -   BINANCECOIN $    592.67 📈   0.27%
+2026-04-05 22:35:02 | INFO     | __main__:main -   BITCOIN $ 67,200.00 📉  -0.19%
+2026-04-05 22:35:02 | INFO     | __main__:main -   CARDANO $      0.24 📉  -1.03%
+2026-04-05 22:35:02 | INFO     | __main__:main -   ETHEREUM $  2,050.28 📉  -0.18%
+2026-04-05 22:35:02 | INFO     | __main__:main -   SOLANA $     79.44 📉  -1.99%
+2026-04-05 22:35:02 | INFO     | __main__:main - Stats: 40 sent, 0 failed, 421s uptime
+2026-04-05 22:35:02 | INFO     | __main__:main - Sleeping for 58.9s...
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.44
+2026-04-05 22:35:02 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-05 22:35:02 | DEBUG    | src.consumer.processor:_update_moving_averages - SOLANA MAs: 5min=$79.45, 15min=$79.45, 1hr=$79.45
+2026-04-05 22:35:02 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.44 (Total: 35)
+2026-04-05 22:35:50 | INFO     | __main__:signal_handler - Shutdown signal received. Stopping producer...
+2026-04-05 22:35:55 | INFO     | __main__:signal_handler - Shutdown signal received. Stopping consumer...
+2026-04-05 22:36:01 | INFO     | __main__:main - Shutting down producer...
+2026-04-05 22:36:01 | INFO     | src.producer.kafka_producer:close - Producer closed
+2026-04-05 22:36:01 | INFO     | __main__:main - ============================================================
+2026-04-05 22:36:01 | INFO     | __main__:main - Producer Statistics
+2026-04-05 22:36:01 | INFO     | __main__:main - ============================================================
+2026-04-05 22:36:01 | INFO     | __main__:main - Total fetches: 8
+2026-04-05 22:36:01 | INFO     | __main__:main - Messages sent: 40
+2026-04-05 22:36:01 | INFO     | __main__:main - Messages failed: 0
+2026-04-05 22:36:01 | INFO     | __main__:main - Uptime: 480s (8.0 minutes)
+2026-04-05 22:36:01 | INFO     | __main__:main - ============================================================
+2026-04-05 22:38:18 | INFO     | src.storage.db_client:connect - ✓ Connected to PostgreSQL
+2026-04-05 22:38:18 | INFO     | src.storage.db_client:close - Database connection closed

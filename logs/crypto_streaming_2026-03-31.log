@@ -1,0 +1,14 @@
+2026-03-31 13:03:34 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-03-31 13:09:00 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-03-31 13:14:15 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-03-31 13:14:25 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-03-31 13:31:13 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-03-31 13:39:38 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-03-31 13:39:55 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+

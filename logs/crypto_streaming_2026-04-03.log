@@ -1,0 +1,456 @@
+2026-04-03 00:31:27 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-04-03 00:34:59 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-04-03 00:35:18 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-04-03 00:39:09 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-04-03 00:39:20 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-04-03 00:39:25 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-04-03 00:45:20 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-04-03 00:48:40 | ERROR    | __main__:connect - Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "crypto_user"
+
+2026-04-03 01:08:29 | INFO     | __main__:connect - ✓ Connected to PostgreSQL
+2026-04-03 01:08:30 | INFO     | __main__:initialize_schema - ✓ Database schema initialized
+2026-04-03 01:08:30 | DEBUG    | __main__:insert_price - ✓ Inserted BTC price: $67234.12
+2026-04-03 01:08:30 | INFO     | __main__:close - Database connection closed
+2026-04-03 01:38:51 | INFO     | __main__:_connect - ✓ Connected to Kafka: localhost:9092
+2026-04-03 01:38:51 | INFO     | __main__:_connect - ✓ Subscribed to topic: crypto-prices
+2026-04-03 01:38:51 | INFO     | __main__:_connect - ✓ Consumer group: crypto-consumer-group
+2026-04-03 01:38:51 | INFO     | __main__:consume_messages - Starting to consume messages...
+2026-04-03 01:39:34 | INFO     | __main__:consume_messages - Consumer interrupted by user
+2026-04-03 01:39:34 | INFO     | __main__:close - Consumer closed
+2026-04-03 01:46:08 | INFO     | __main__:main - ============================================================
+2026-04-03 01:46:08 | INFO     | __main__:main - Starting Crypto Price Producer
+2026-04-03 01:46:08 | INFO     | __main__:main - ============================================================
+2026-04-03 01:46:08 | INFO     | __main__:main - Tracking: ['bitcoin', 'ethereum', 'binancecoin', 'cardano', 'solana']
+2026-04-03 01:46:08 | INFO     | __main__:main - Fetch interval: 60s
+2026-04-03 01:46:08 | INFO     | __main__:main - Kafka topic: crypto-prices
+2026-04-03 01:46:08 | INFO     | __main__:main - ============================================================
+2026-04-03 01:46:08 | INFO     | src.producer.price_fetcher:__init__ - PriceFetcher initialized for: ['bitcoin', 'ethereum', 'binancecoin', 'cardano', 'solana']
+2026-04-03 01:46:08 | INFO     | src.producer.kafka_producer:_connect - ✓ Connected to Kafka: localhost:9092
+2026-04-03 01:46:08 | INFO     | src.producer.kafka_producer:_connect - ✓ Publishing to topic: crypto-prices
+2026-04-03 01:46:08 | INFO     | __main__:main - ✓ All components initialized
+2026-04-03 01:46:08 | INFO     | __main__:main - Fetching prices...
+2026-04-03 01:46:09 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $583.69
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 0
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $66,888.00
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 1
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 2
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,066.21
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 3
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $78.99
+2026-04-03 01:46:10 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 4
+2026-04-03 01:46:10 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-03 01:46:10 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-03 01:46:10 | INFO     | __main__:main -   BINANCECOIN $    583.69 📉  -4.58%
+2026-04-03 01:46:10 | INFO     | __main__:main -   BITCOIN $ 66,888.00 📉  -1.69%
+2026-04-03 01:46:10 | INFO     | __main__:main -   CARDANO $      0.24 📉  -3.67%
+2026-04-03 01:46:10 | INFO     | __main__:main -   ETHEREUM $  2,066.21 📉  -3.27%
+2026-04-03 01:46:10 | INFO     | __main__:main -   SOLANA $     78.99 📉  -5.01%
+2026-04-03 01:46:10 | INFO     | __main__:main - Stats: 5 sent, 0 failed, 2s uptime
+2026-04-03 01:46:10 | INFO     | __main__:main - Sleeping for 58.4s...
+2026-04-03 01:46:42 | INFO     | __main__:signal_handler - Shutdown signal received. Stopping producer...
+2026-04-03 01:47:08 | INFO     | __main__:main - Shutting down producer...
+2026-04-03 01:47:08 | INFO     | src.producer.kafka_producer:close - Producer closed
+2026-04-03 01:47:08 | INFO     | __main__:main - ============================================================
+2026-04-03 01:47:08 | INFO     | __main__:main - Producer Statistics
+2026-04-03 01:47:08 | INFO     | __main__:main - ============================================================
+2026-04-03 01:47:08 | INFO     | __main__:main - Total fetches: 1
+2026-04-03 01:47:08 | INFO     | __main__:main - Messages sent: 5
+2026-04-03 01:47:08 | INFO     | __main__:main - Messages failed: 0
+2026-04-03 01:47:08 | INFO     | __main__:main - Uptime: 60s (1.0 minutes)
+2026-04-03 01:47:08 | INFO     | __main__:main - ============================================================
+2026-04-03 01:48:59 | INFO     | __main__:main - ============================================================
+2026-04-03 01:48:59 | INFO     | __main__:main - Starting Crypto Price Consumer
+2026-04-03 01:48:59 | INFO     | __main__:main - ============================================================
+2026-04-03 01:48:59 | INFO     | src.storage.db_client:connect - ✓ Connected to PostgreSQL
+2026-04-03 01:49:00 | INFO     | src.storage.db_client:initialize_schema - ✓ Database schema initialized
+2026-04-03 01:49:00 | INFO     | src.consumer.kafka_consumer:_connect - ✓ Connected to Kafka: localhost:9092
+2026-04-03 01:49:00 | INFO     | src.consumer.kafka_consumer:_connect - ✓ Subscribed to topic: crypto-prices
+2026-04-03 01:49:00 | INFO     | src.consumer.kafka_consumer:_connect - ✓ Consumer group: crypto-consumer-group
+2026-04-03 01:49:00 | INFO     | __main__:main - ✓ All components initialized
+2026-04-03 01:49:00 | INFO     | __main__:main - Waiting for messages...
+2026-04-03 01:49:00 | INFO     | src.consumer.kafka_consumer:consume_messages - Starting to consume messages...
+2026-04-03 01:49:03 | ERROR    | src.storage.db_client:insert_price - Insert failed: value too long for type character varying(10)
+
+2026-04-03 01:49:03 | WARNING  | __main__:process_message - Failed to process BINANCECOIN
+2026-04-03 01:49:03 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $66888
+2026-04-03 01:49:03 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-03 01:49:03 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:49:03 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $66,888.00 (Total: 1)
+2026-04-03 01:49:03 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.239506
+2026-04-03 01:49:03 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-03 01:49:03 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:49:03 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 2)
+2026-04-03 01:49:03 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2066.21
+2026-04-03 01:49:03 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-03 01:49:03 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:49:03 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,066.21 (Total: 3)
+2026-04-03 01:49:03 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $78.99
+2026-04-03 01:49:03 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-03 01:49:03 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:49:03 | INFO     | __main__:process_message - ✓ Processed SOLANA: $78.99 (Total: 4)
+2026-04-03 01:49:12 | INFO     | __main__:signal_handler - Shutdown signal received. Stopping consumer...
+2026-04-03 01:49:39 | INFO     | __main__:main - ============================================================
+2026-04-03 01:49:39 | INFO     | __main__:main - Starting Crypto Price Producer
+2026-04-03 01:49:39 | INFO     | __main__:main - ============================================================
+2026-04-03 01:49:39 | INFO     | __main__:main - Tracking: ['bitcoin', 'ethereum', 'binancecoin', 'cardano', 'solana']
+2026-04-03 01:49:39 | INFO     | __main__:main - Fetch interval: 60s
+2026-04-03 01:49:39 | INFO     | __main__:main - Kafka topic: crypto-prices
+2026-04-03 01:49:39 | INFO     | __main__:main - ============================================================
+2026-04-03 01:49:39 | INFO     | src.producer.price_fetcher:__init__ - PriceFetcher initialized for: ['bitcoin', 'ethereum', 'binancecoin', 'cardano', 'solana']
+2026-04-03 01:49:39 | INFO     | src.producer.kafka_producer:_connect - ✓ Connected to Kafka: localhost:9092
+2026-04-03 01:49:39 | INFO     | src.producer.kafka_producer:_connect - ✓ Publishing to topic: crypto-prices
+2026-04-03 01:49:39 | INFO     | __main__:main - ✓ All components initialized
+2026-04-03 01:49:39 | INFO     | __main__:main - Fetching prices...
+2026-04-03 01:49:44 | INFO     | __main__:main - ============================================================
+2026-04-03 01:49:44 | INFO     | __main__:main - Starting Crypto Price Consumer
+2026-04-03 01:49:44 | INFO     | __main__:main - ============================================================
+2026-04-03 01:49:44 | INFO     | src.storage.db_client:connect - ✓ Connected to PostgreSQL
+2026-04-03 01:49:44 | INFO     | src.storage.db_client:initialize_schema - ✓ Database schema initialized
+2026-04-03 01:49:44 | INFO     | src.consumer.kafka_consumer:_connect - ✓ Connected to Kafka: localhost:9092
+2026-04-03 01:49:44 | INFO     | src.consumer.kafka_consumer:_connect - ✓ Subscribed to topic: crypto-prices
+2026-04-03 01:49:44 | INFO     | src.consumer.kafka_consumer:_connect - ✓ Consumer group: crypto-consumer-group
+2026-04-03 01:49:44 | INFO     | __main__:main - ✓ All components initialized
+2026-04-03 01:49:44 | INFO     | __main__:main - Waiting for messages...
+2026-04-03 01:49:44 | INFO     | src.consumer.kafka_consumer:consume_messages - Starting to consume messages...
+2026-04-03 01:49:48 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $583.99
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 5
+2026-04-03 01:49:48 | ERROR    | src.storage.db_client:insert_price - Insert failed: value too long for type character varying(10)
+
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $66,929.00
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 6
+2026-04-03 01:49:48 | WARNING  | __main__:process_message - Failed to process BINANCECOIN
+2026-04-03 01:49:48 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $66929
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 7
+2026-04-03 01:49:48 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-03 01:49:48 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:49:48 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $66,929.00 (Total: 5)
+2026-04-03 01:49:48 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.239719
+2026-04-03 01:49:48 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,068.96
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 8
+2026-04-03 01:49:48 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:49:48 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 6)
+2026-04-03 01:49:48 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2068.96
+2026-04-03 01:49:48 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-03 01:49:48 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:49:48 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,068.96 (Total: 7)
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.07
+2026-04-03 01:49:48 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 9
+2026-04-03 01:49:48 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-03 01:49:48 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-03 01:49:48 | INFO     | __main__:main -   BINANCECOIN $    583.99 📉  -4.53%
+2026-04-03 01:49:48 | INFO     | __main__:main -   BITCOIN $ 66,929.00 📉  -1.63%
+2026-04-03 01:49:48 | INFO     | __main__:main -   CARDANO $      0.24 📉  -3.59%
+2026-04-03 01:49:48 | INFO     | __main__:main -   ETHEREUM $  2,068.96 📉  -3.14%
+2026-04-03 01:49:48 | INFO     | __main__:main -   SOLANA $     79.07 📉  -4.92%
+2026-04-03 01:49:48 | INFO     | __main__:main - Stats: 5 sent, 0 failed, 8s uptime
+2026-04-03 01:49:48 | INFO     | __main__:main - Sleeping for 51.6s...
+2026-04-03 01:49:48 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.07
+2026-04-03 01:49:48 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-03 01:49:48 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:49:48 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.07 (Total: 8)
+2026-04-03 01:50:39 | INFO     | __main__:main - Fetching prices...
+2026-04-03 01:50:41 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $583.99
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 10
+2026-04-03 01:50:41 | ERROR    | src.storage.db_client:insert_price - Insert failed: value too long for type character varying(10)
+
+2026-04-03 01:50:41 | WARNING  | __main__:process_message - Failed to process BINANCECOIN
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $66,929.00
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 11
+2026-04-03 01:50:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $66929
+2026-04-03 01:50:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-03 01:50:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:50:41 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $66,929.00 (Total: 9)
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 12
+2026-04-03 01:50:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.239719
+2026-04-03 01:50:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-03 01:50:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:50:41 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 10)
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,068.96
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 13
+2026-04-03 01:50:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2068.96
+2026-04-03 01:50:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-03 01:50:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:50:41 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,068.96 (Total: 11)
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.07
+2026-04-03 01:50:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 14
+2026-04-03 01:50:41 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-03 01:50:41 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-03 01:50:41 | INFO     | __main__:main -   BINANCECOIN $    583.99 📉  -4.53%
+2026-04-03 01:50:41 | INFO     | __main__:main -   BITCOIN $ 66,929.00 📉  -1.63%
+2026-04-03 01:50:41 | INFO     | __main__:main -   CARDANO $      0.24 📉  -3.59%
+2026-04-03 01:50:41 | INFO     | __main__:main -   ETHEREUM $  2,068.96 📉  -3.14%
+2026-04-03 01:50:41 | INFO     | __main__:main -   SOLANA $     79.07 📉  -4.92%
+2026-04-03 01:50:41 | INFO     | __main__:main - Stats: 10 sent, 0 failed, 61s uptime
+2026-04-03 01:50:41 | INFO     | __main__:main - Sleeping for 58.9s...
+2026-04-03 01:50:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.07
+2026-04-03 01:50:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-03 01:50:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:50:41 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.07 (Total: 12)
+2026-04-03 01:51:39 | INFO     | __main__:main - Fetching prices...
+2026-04-03 01:51:41 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $584.18
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 15
+2026-04-03 01:51:41 | ERROR    | src.storage.db_client:insert_price - Insert failed: value too long for type character varying(10)
+
+2026-04-03 01:51:41 | WARNING  | __main__:process_message - Failed to process BINANCECOIN
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $66,977.00
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 16
+2026-04-03 01:51:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $66977
+2026-04-03 01:51:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-03 01:51:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:51:41 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $66,977.00 (Total: 13)
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 17
+2026-04-03 01:51:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.239973
+2026-04-03 01:51:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-03 01:51:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:51:41 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 14)
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,070.08
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 18
+2026-04-03 01:51:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2070.08
+2026-04-03 01:51:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-03 01:51:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:51:41 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,070.08 (Total: 15)
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.15
+2026-04-03 01:51:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 19
+2026-04-03 01:51:41 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-03 01:51:41 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-03 01:51:41 | INFO     | __main__:main -   BINANCECOIN $    584.18 📉  -4.50%
+2026-04-03 01:51:41 | INFO     | __main__:main -   BITCOIN $ 66,977.00 📉  -1.64%
+2026-04-03 01:51:41 | INFO     | __main__:main -   CARDANO $      0.24 📉  -3.38%
+2026-04-03 01:51:41 | INFO     | __main__:main -   ETHEREUM $  2,070.08 📉  -3.20%
+2026-04-03 01:51:41 | INFO     | __main__:main -   SOLANA $     79.15 📉  -4.55%
+2026-04-03 01:51:41 | INFO     | __main__:main - Stats: 15 sent, 0 failed, 121s uptime
+2026-04-03 01:51:41 | INFO     | __main__:main - Sleeping for 58.8s...
+2026-04-03 01:51:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.15
+2026-04-03 01:51:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-03 01:51:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:51:41 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.15 (Total: 16)
+2026-04-03 01:52:40 | INFO     | __main__:main - Fetching prices...
+2026-04-03 01:52:41 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $584.17
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 20
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $66,955.00
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 21
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 22
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,069.97
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 23
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.16
+2026-04-03 01:52:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 24
+2026-04-03 01:52:41 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-03 01:52:41 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-03 01:52:41 | INFO     | __main__:main -   BINANCECOIN $    584.17 📉  -4.50%
+2026-04-03 01:52:41 | INFO     | __main__:main -   BITCOIN $ 66,955.00 📉  -1.67%
+2026-04-03 01:52:41 | INFO     | __main__:main -   CARDANO $      0.24 📉  -3.37%
+2026-04-03 01:52:41 | INFO     | __main__:main -   ETHEREUM $  2,069.97 📉  -3.21%
+2026-04-03 01:52:41 | INFO     | __main__:main -   SOLANA $     79.16 📉  -4.54%
+2026-04-03 01:52:41 | INFO     | __main__:main - Stats: 20 sent, 0 failed, 181s uptime
+2026-04-03 01:52:41 | INFO     | __main__:main - Sleeping for 58.6s...
+2026-04-03 01:52:58 | ERROR    | src.storage.db_client:insert_price - Insert failed: value too long for type character varying(10)
+
+2026-04-03 01:52:58 | WARNING  | __main__:process_message - Failed to process BINANCECOIN
+2026-04-03 01:52:58 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $66955
+2026-04-03 01:52:58 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-03 01:52:58 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:52:58 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $66,955.00 (Total: 1)
+2026-04-03 01:52:58 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.240007
+2026-04-03 01:52:58 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-03 01:52:58 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:52:58 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 2)
+2026-04-03 01:52:58 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2069.97
+2026-04-03 01:52:58 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-03 01:52:58 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:52:58 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,069.97 (Total: 3)
+2026-04-03 01:52:58 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.16
+2026-04-03 01:52:58 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-03 01:52:58 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:52:58 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.16 (Total: 4)
+2026-04-03 01:53:40 | INFO     | __main__:main - Fetching prices...
+2026-04-03 01:53:41 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $584.17
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 25
+2026-04-03 01:53:41 | ERROR    | src.storage.db_client:insert_price - Insert failed: value too long for type character varying(10)
+
+2026-04-03 01:53:41 | WARNING  | __main__:process_message - Failed to process BINANCECOIN
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $66,955.00
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 26
+2026-04-03 01:53:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $66955
+2026-04-03 01:53:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-03 01:53:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:53:41 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $66,955.00 (Total: 5)
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 27
+2026-04-03 01:53:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.240007
+2026-04-03 01:53:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-03 01:53:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:53:41 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 6)
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,069.97
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 28
+2026-04-03 01:53:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2069.97
+2026-04-03 01:53:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-03 01:53:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:53:41 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,069.97 (Total: 7)
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.16
+2026-04-03 01:53:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 29
+2026-04-03 01:53:41 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-03 01:53:41 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-03 01:53:41 | INFO     | __main__:main -   BINANCECOIN $    584.17 📉  -4.50%
+2026-04-03 01:53:41 | INFO     | __main__:main -   BITCOIN $ 66,955.00 📉  -1.67%
+2026-04-03 01:53:41 | INFO     | __main__:main -   CARDANO $      0.24 📉  -3.37%
+2026-04-03 01:53:41 | INFO     | __main__:main -   ETHEREUM $  2,069.97 📉  -3.21%
+2026-04-03 01:53:41 | INFO     | __main__:main -   SOLANA $     79.16 📉  -4.54%
+2026-04-03 01:53:41 | INFO     | __main__:main - Stats: 25 sent, 0 failed, 241s uptime
+2026-04-03 01:53:41 | INFO     | __main__:main - Sleeping for 58.8s...
+2026-04-03 01:53:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.16
+2026-04-03 01:53:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-03 01:53:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:53:41 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.16 (Total: 8)
+2026-04-03 01:54:40 | INFO     | __main__:main - Fetching prices...
+2026-04-03 01:54:48 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-03 01:54:48 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $583.47
+2026-04-03 01:54:48 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 30
+2026-04-03 01:54:49 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $66,920.00
+2026-04-03 01:54:49 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 31
+2026-04-03 01:54:49 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-03 01:54:49 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 32
+2026-04-03 01:54:49 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,068.60
+2026-04-03 01:54:49 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 33
+2026-04-03 01:54:49 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.15
+2026-04-03 01:54:49 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 34
+2026-04-03 01:54:49 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-03 01:54:49 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-03 01:54:49 | INFO     | __main__:main -   BINANCECOIN $    583.47 📉  -4.62%
+2026-04-03 01:54:49 | INFO     | __main__:main -   BITCOIN $ 66,920.00 📉  -1.72%
+2026-04-03 01:54:49 | INFO     | __main__:main -   CARDANO $      0.24 📉  -3.33%
+2026-04-03 01:54:49 | INFO     | __main__:main -   ETHEREUM $  2,068.60 📉  -3.27%
+2026-04-03 01:54:49 | INFO     | __main__:main -   SOLANA $     79.15 📉  -4.55%
+2026-04-03 01:54:49 | INFO     | __main__:main - Stats: 30 sent, 0 failed, 309s uptime
+2026-04-03 01:54:49 | INFO     | __main__:main - Sleeping for 50.9s...
+2026-04-03 01:54:49 | ERROR    | src.storage.db_client:insert_price - Insert failed: value too long for type character varying(10)
+
+2026-04-03 01:54:49 | WARNING  | __main__:process_message - Failed to process BINANCECOIN
+2026-04-03 01:54:49 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $66920
+2026-04-03 01:54:49 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-03 01:54:49 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:54:49 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $66,920.00 (Total: 9)
+2026-04-03 01:54:49 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.240108
+2026-04-03 01:54:49 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-03 01:54:49 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:54:49 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 10)
+2026-04-03 01:54:49 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2068.6
+2026-04-03 01:54:49 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-03 01:54:49 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:54:49 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,068.60 (Total: 11)
+2026-04-03 01:54:49 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.15
+2026-04-03 01:54:49 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-03 01:54:49 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:54:49 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.15 (Total: 12)
+2026-04-03 01:55:39 | INFO     | src.storage.db_client:connect - ✓ Connected to PostgreSQL
+2026-04-03 01:55:40 | INFO     | __main__:main - Fetching prices...
+2026-04-03 01:55:40 | INFO     | src.storage.db_client:close - Database connection closed
+2026-04-03 01:55:41 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $583.47
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 35
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $66,920.00
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 36
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 37
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,068.60
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 38
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.15
+2026-04-03 01:55:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 39
+2026-04-03 01:55:41 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-03 01:55:41 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-03 01:55:41 | INFO     | __main__:main -   BINANCECOIN $    583.47 📉  -4.62%
+2026-04-03 01:55:41 | INFO     | __main__:main -   BITCOIN $ 66,920.00 📉  -1.72%
+2026-04-03 01:55:41 | INFO     | __main__:main -   CARDANO $      0.24 📉  -3.33%
+2026-04-03 01:55:41 | INFO     | __main__:main -   ETHEREUM $  2,068.60 📉  -3.27%
+2026-04-03 01:55:41 | INFO     | __main__:main -   SOLANA $     79.15 📉  -4.55%
+2026-04-03 01:55:41 | INFO     | __main__:main - Stats: 35 sent, 0 failed, 361s uptime
+2026-04-03 01:55:41 | INFO     | __main__:main - Sleeping for 58.8s...
+2026-04-03 01:55:41 | ERROR    | src.storage.db_client:insert_price - Insert failed: value too long for type character varying(10)
+
+2026-04-03 01:55:41 | WARNING  | __main__:process_message - Failed to process BINANCECOIN
+2026-04-03 01:55:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $66920
+2026-04-03 01:55:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-03 01:55:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:55:41 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $66,920.00 (Total: 13)
+2026-04-03 01:55:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.240108
+2026-04-03 01:55:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-03 01:55:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:55:41 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 14)
+2026-04-03 01:55:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2068.6
+2026-04-03 01:55:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-03 01:55:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:55:41 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,068.60 (Total: 15)
+2026-04-03 01:55:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.15
+2026-04-03 01:55:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-03 01:55:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:55:41 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.15 (Total: 16)
+2026-04-03 01:56:40 | INFO     | __main__:main - Fetching prices...
+2026-04-03 01:56:41 | INFO     | src.producer.price_fetcher:fetch_prices - ✓ Fetched prices for 5 cryptocurrencies
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BINANCECOIN @ $582.98
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 40
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent BITCOIN @ $66,912.00
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 41
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent CARDANO @ $0.24
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 42
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent ETHEREUM @ $2,067.66
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 43
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price - ✓ Sent SOLANA @ $79.16
+2026-04-03 01:56:41 | DEBUG    | src.producer.kafka_producer:send_price -   Partition: 0, Offset: 44
+2026-04-03 01:56:41 | INFO     | src.producer.kafka_producer:send_batch - Batch sent: 5 success, 0 failed
+2026-04-03 01:56:41 | INFO     | __main__:main - Sent 5/5 prices to Kafka
+2026-04-03 01:56:41 | INFO     | __main__:main -   BINANCECOIN $    582.98 📉  -4.66%
+2026-04-03 01:56:41 | INFO     | __main__:main -   BITCOIN $ 66,912.00 📉  -1.69%
+2026-04-03 01:56:41 | INFO     | __main__:main -   CARDANO $      0.24 📉  -3.26%
+2026-04-03 01:56:41 | INFO     | __main__:main -   ETHEREUM $  2,067.66 📉  -3.20%
+2026-04-03 01:56:41 | INFO     | __main__:main -   SOLANA $     79.16 📉  -4.41%
+2026-04-03 01:56:41 | INFO     | __main__:main - Stats: 40 sent, 0 failed, 421s uptime
+2026-04-03 01:56:41 | INFO     | __main__:main - Sleeping for 58.6s...
+2026-04-03 01:56:41 | ERROR    | src.storage.db_client:insert_price - Insert failed: value too long for type character varying(10)
+
+2026-04-03 01:56:41 | WARNING  | __main__:process_message - Failed to process BINANCECOIN
+2026-04-03 01:56:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted BITCOIN price: $66912
+2026-04-03 01:56:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for BITCOIN
+2026-04-03 01:56:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:56:41 | INFO     | __main__:process_message - ✓ Processed BITCOIN: $66,912.00 (Total: 17)
+2026-04-03 01:56:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted CARDANO price: $0.240102
+2026-04-03 01:56:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for CARDANO
+2026-04-03 01:56:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:56:41 | INFO     | __main__:process_message - ✓ Processed CARDANO: $0.24 (Total: 18)
+2026-04-03 01:56:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted ETHEREUM price: $2067.66
+2026-04-03 01:56:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for ETHEREUM
+2026-04-03 01:56:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:56:41 | INFO     | __main__:process_message - ✓ Processed ETHEREUM: $2,067.66 (Total: 19)
+2026-04-03 01:56:41 | DEBUG    | src.storage.db_client:insert_price - ✓ Inserted SOLANA price: $79.16
+2026-04-03 01:56:41 | DEBUG    | src.storage.db_client:insert_moving_averages - ✓ Inserted moving averages for SOLANA
+2026-04-03 01:56:41 | ERROR    | src.consumer.processor:_update_moving_averages - MA update failed: Invalid format specifier
+2026-04-03 01:56:41 | INFO     | __main__:process_message - ✓ Processed SOLANA: $79.16 (Total: 20)
+2026-04-03 01:56:44 | INFO     | __main__:signal_handler - Shutdown signal received. Stopping producer...
+2026-04-03 01:57:04 | INFO     | __main__:signal_handler - Shutdown signal received. Stopping consumer...
+2026-04-03 01:57:40 | INFO     | __main__:main - Shutting down producer...
+2026-04-03 01:57:40 | INFO     | src.producer.kafka_producer:close - Producer closed
+2026-04-03 01:57:40 | INFO     | __main__:main - ============================================================
+2026-04-03 01:57:40 | INFO     | __main__:main - Producer Statistics
+2026-04-03 01:57:40 | INFO     | __main__:main - ============================================================
+2026-04-03 01:57:40 | INFO     | __main__:main - Total fetches: 8
+2026-04-03 01:57:40 | INFO     | __main__:main - Messages sent: 40
+2026-04-03 01:57:40 | INFO     | __main__:main - Messages failed: 0
+2026-04-03 01:57:40 | INFO     | __main__:main - Uptime: 480s (8.0 minutes)
+2026-04-03 01:57:40 | INFO     | __main__:main - ============================================================
