@@ -351,42 +351,7 @@ Open browser: **http://localhost:8501**
 
 ---
 
-## 🎓 Skills Demonstrated
 
-### Data Engineering
-- ✅ **Real-time streaming** with Apache Kafka
-- ✅ **Event-driven architecture** design
-- ✅ **Stream processing** and transformation
-- ✅ **Time-series database** design (PostgreSQL)
-- ✅ **ETL pipeline** implementation
-- ✅ **Data quality** validation
-
-### Software Engineering
-- ✅ **Clean code architecture** with separation of concerns
-- ✅ **Configuration management** via environment variables
-- ✅ **Comprehensive logging** for debugging
-- ✅ **Error handling** and retry logic
-- ✅ **Graceful shutdown** with signal handling
-
-### DevOps
-- ✅ **Docker containerization** for all services
-- ✅ **Docker Compose** orchestration
-- ✅ **Service dependencies** management
-- ✅ **Volume persistence** for data
-
-### Data Science
-- ✅ **Time-series analysis** and forecasting
-- ✅ **Moving average** calculations
-- ✅ **Anomaly detection** for alerts
-- ✅ **Statistical metrics** computation
-
-### Visualization
-- ✅ **Interactive dashboards** with Streamlit
-- ✅ **Real-time updates** without page refresh
-- ✅ **Responsive design** for different screens
-- ✅ **Multi-tab interface** for organization
-
----
 
 ## 📸 Screenshots
 
